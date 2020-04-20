@@ -129,8 +129,9 @@ $ curl -s https://getcomposer.org/installer | php
 
 $ php composer.phar update
 
-$ sudo chmod 777 App
-$ sudo chmod 777 public
+$ sudo chmod -R 777 App
+$ sudo chmod -R 777 public
+$ sudo chmod -R 777 Core
 
 Step 6 — Configure Arcturus Morningstar
 
