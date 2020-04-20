@@ -204,7 +204,7 @@ Step 8 — Configure Cosmic
 
 $ Import Cosmic database in which is located in Database folder in Cosmic git
 
-$ Enter database settings in .env file which is located in root folder of Cosmic folder
+$ Enter database settings in .env file which is located in root folder of Cosmic folder (fixes db fails)
 
 Step 9 - Remember to check config.php file in folder App in /var/www/example.com/Cosmic/
 $ go into - nano confing.php -  'client_swf'                  => 'HabboNew.swf', change to 'Habbo.swf', 
