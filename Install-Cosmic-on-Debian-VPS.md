@@ -137,7 +137,7 @@ Step 6 — Configure Arcturus Morningstar
 
 $ mkdir /home/Arcturus
 $ cd /home/Arcturus
-$ wget https://git.krews.org/morningstar/Arcturus-Community/uploads/79714cdd8e8a45d3d8eab3d79608d8bf/2-3-0.zip
+$ wget http://www.mediafire.com/file/ksdtnwi1bttr9sc/Arcturus_Morningstar_2.3.0.zip
 
 $ sudo apt-get install unzip
 $ unzip 2-3-0.zip
@@ -169,7 +169,7 @@ Step 7 — Install Morningstar Catalogue
 
 $ sudo mkdir /var/www/images.example.com
 $ sudo cd /var/www/images.example.com
-$ sudo wget https://git.krews.org/morningstar/morningstar-catalogue/-/archive/master/morningstar-catalogue-master.zip
+$ sudo wget http://www.mediafire.com/file/zp1p5rsm6taevuc/morningstar-catalogue-master.zip
 
 $ unzip morningstar-catalogue-master.zip
 
