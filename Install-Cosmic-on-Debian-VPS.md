@@ -121,7 +121,7 @@ $ sudo mkdir /var/www/example.com
 $ cd /var/www/example.com
 
 $ sudo apt install git
-$ sudo git clone https://github.com/devraizer/Cosmic.git ./
+$ sudo git clone https://github.com/ItsaPerryBob/Cosmic.git ./
 
 $ cd /var/www/example.com/Cosmic
     $ sudo apt install curl
